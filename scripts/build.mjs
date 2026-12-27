@@ -1,6 +1,7 @@
 import { readFile, writeFile, mkdir, rm, copyFile, cp } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const data = JSON.parse(await readFile(path.join(root, 'src/data.json'), 'utf8'));
@@ -11,6 +12,7 @@ const e = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replac
 const star = '<span aria-hidden="true">✦</span>';
 const arrow = '<span aria-hidden="true">↗</span>';
 const link = (prefix, destination) => prefix + destination;
+const assetVersions = Object.fromEntries(await Promise.all(['styles.css', 'app.js'].map(async file => [file, createHash('sha256').update(await readFile(path.join(root, 'src', file))).digest('hex').slice(0, 12)])));
 
 await rm(out, { recursive: true, force: true });
 await mkdir(path.join(out, 'assets'), { recursive: true });
@@ -24,7 +26,7 @@ function shell({ title, description, content, prefix = './', section = '', canon
 <meta name="theme-color" content="#121018"><meta name="color-scheme" content="dark"><meta name="description" content="${e(description)}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="JODOL OFFICIAL"><meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(description)}"><meta property="og:url" content="https://ginghum.github.io/JODOL/${canonical}"><meta property="og:locale" content="ja_JP">
 <link rel="canonical" href="https://ginghum.github.io/JODOL/${canonical}"><title>${e(title)}</title>
-<link rel="icon" href="${prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${prefix}assets/styles.css"><script src="${prefix}assets/app.js" defer></script></head>
+<link rel="icon" href="${prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${prefix}assets/styles.css?v=${assetVersions['styles.css']}"><script src="${prefix}assets/app.js?v=${assetVersions['app.js']}" defer></script></head>
 <body><a class="skip-link" href="#main">本文へ</a>
 <header class="site-header"><a class="brand" href="${prefix}" aria-label="JODOL トップ"><span class="brand-mark" aria-hidden="true">✦</span>JODOL<span class="brand-sub">OFFICIAL</span></a>
 <button class="menu-toggle" type="button" aria-controls="global-nav" aria-expanded="false" data-menu-toggle><span>MENU</span><i aria-hidden="true"></i></button>
