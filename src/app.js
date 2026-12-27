@@ -1,5 +1,18 @@
 document.documentElement.classList.add('js');
 
+// Preserve the adopted portrait; use the same owned game asset if the raw host
+// has a transient outage. Each image gets at most one fallback attempt.
+for (const image of document.querySelectorAll('img[data-fallback]')) {
+  const fallback = () => {
+    if (!image.dataset.fallback) return;
+    const source = image.dataset.fallback;
+    delete image.dataset.fallback;
+    image.src = source;
+  };
+  image.addEventListener('error', fallback);
+  if (image.complete && image.naturalWidth === 0) fallback();
+}
+
 const toggle = document.querySelector('[data-menu-toggle]');
 const nav = document.querySelector('#global-nav');
 function closeMenu(returnFocus = false) {

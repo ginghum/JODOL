@@ -30,7 +30,7 @@ function shell({ title, description, content, prefix = './', section = '', canon
 <nav id="global-nav" aria-label="メインナビゲーション"><a href="${prefix}" ${section === 'home' ? 'aria-current="page"' : ''}>TOP</a><a href="${prefix}idols/" ${section === 'idols' ? 'aria-current="page"' : ''}>IDOLS</a><a href="${prefix}teams/" ${section === 'teams' ? 'aria-current="page"' : ''}>TEAMS</a><a href="${prefix}#about">ABOUT</a><a class="nav-game" href="https://ginghum.github.io/IDOL/" target="_blank" rel="noopener noreferrer">CARD GAME ${arrow}<span class="sr-only">（新しいタブ）</span></a></nav></header>
 <main id="main">${content}</main>
 <footer class="site-footer"><a class="brand" href="${prefix}">${star} JODOL</a><p>54 COLORS. EACH ONE, A STAR.</p><div><a href="${prefix}idols/">アイドル一覧</a><a href="${prefix}teams/">チーム一覧</a><a href="https://ginghum.github.io/IDOL/" target="_blank" rel="noopener noreferrer">カードゲーム IDOL ${arrow}<span class="sr-only">（新しいタブ）</span></a></div><small>© JODOL</small></footer>
-</body></html>`;
+</body></html>`.replace(/src="(https:\/\/raw\.githubusercontent\.com\/ginghum\/IDOL\/[a-f0-9]{40}\/(assets\/art\/[^"?]+))"/g, (_, source, asset) => `src="${source}" data-fallback="https://ginghum.github.io/IDOL/${asset}"`);
 }
 
 function card(c, prefix, { featured = false } = {}) {
