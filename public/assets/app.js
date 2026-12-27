@@ -1,5 +1,18 @@
 document.documentElement.classList.add('js');
 
+for (const viewer of document.querySelectorAll('[data-costume-viewer]')) {
+  const controls = viewer.querySelector('.costume-switcher');
+  const images = [...viewer.querySelectorAll('[data-costume-image]')];
+  const buttons = [...viewer.querySelectorAll('button[data-costume]')];
+  const label = viewer.querySelector('[data-costume-label][role="status"]');
+  controls.hidden = false;
+  for (const button of buttons) button.addEventListener('click', () => {
+    for (const image of images) image.hidden = image.dataset.costumeImage !== button.dataset.costume;
+    for (const choice of buttons) choice.setAttribute('aria-pressed', String(choice === button));
+    label.textContent = button.dataset.costumeLabel;
+  });
+}
+
 // Preserve the adopted portrait; use the same owned game asset if the raw host
 // has a transient outage. Each image gets at most one fallback attempt.
 for (const image of document.querySelectorAll('img[data-fallback]')) {

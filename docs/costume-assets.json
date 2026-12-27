@@ -1,0 +1,292 @@
+{
+  "chie": {
+    "sourceLibraryId": "libfile_2bb98620db7481918dd96dd70c2ce03a",
+    "sourceFilename": "藍色カーディガンのチエ.png",
+    "asset": "assets/costumes/chie.webp"
+  },
+  "kono": {
+    "sourceLibraryId": "libfile_088fa43db9d081919341cd3df895747b",
+    "sourceFilename": "眼鏡を直す小さな才媛.png",
+    "asset": "assets/costumes/kono.webp"
+  },
+  "miyabi": {
+    "sourceLibraryId": "libfile_acef18022de08191bd7f96d15c9db9ba",
+    "sourceFilename": "眼帯ミヤビのネイビーコーデ.png",
+    "asset": "assets/costumes/miyabi.webp"
+  },
+  "shio": {
+    "sourceLibraryId": "libfile_f31ea6c7bfec81919a201608e169c962",
+    "sourceFilename": "抹茶色ボブの都会派アイドル.png",
+    "asset": "assets/costumes/shio.webp"
+  },
+  "queen": {
+    "sourceLibraryId": "libfile_a6fc37df52f88191915e08480e94d491",
+    "sourceFilename": "深緑髪の女王、辛子色の装い.png",
+    "asset": "assets/costumes/queen.webp"
+  },
+  "maimai": {
+    "sourceLibraryId": "libfile_31f8d6e5ad7c81918a5821f4371eeb58",
+    "sourceFilename": "ミントボブの元気なトラックスーツ.png",
+    "asset": "assets/costumes/maimai.webp"
+  },
+  "mimino": {
+    "sourceLibraryId": "libfile_68481969f2a48191aef91c0bb1a10c48",
+    "sourceFilename": "白髪ボブのミミノ、黒トップスと白いエプロンドレス.png",
+    "asset": "assets/costumes/mimino.webp"
+  },
+  "ageha": {
+    "sourceLibraryId": "libfile_9e4fb1e1218c8191a644eb4aa50d8872",
+    "sourceFilename": "アゲハの異色の瞳カジュアルポートレート.png",
+    "asset": "assets/costumes/ageha.webp"
+  },
+  "iehime": {
+    "sourceLibraryId": "libfile_d6e3be7667f48191a83923346bfb3873",
+    "sourceFilename": "紫リボンの小さな笑み.png",
+    "asset": "assets/costumes/iehime.webp"
+  },
+  "dragon": {
+    "sourceLibraryId": "libfile_3ee885861254819183baaf1d07a5f0f3",
+    "sourceFilename": "アクア髪のドラゴン系アイドル.png",
+    "asset": "assets/costumes/dragon.webp"
+  },
+  "hotaru": {
+    "sourceLibraryId": "libfile_be868212e9108191b4bf5302ab453f29",
+    "sourceFilename": "秋色カーディガンのホタル.png",
+    "asset": "assets/costumes/hotaru.webp"
+  },
+  "ichiru": {
+    "sourceLibraryId": "libfile_e25d8cd19b008191a11b371db574ba0b",
+    "sourceFilename": "紺髪ハイバンの清楚カジュアル.png",
+    "asset": "assets/costumes/ichiru.webp"
+  },
+  "hataori": {
+    "sourceLibraryId": "libfile_9121be63d0948191a41ed500ac0d76ff",
+    "sourceFilename": "オレンジ髪のいたずらっ子、ピースサイン.png",
+    "asset": "assets/costumes/hataori.webp"
+  },
+  "nanaho": {
+    "sourceLibraryId": "libfile_0d63e4a497b88191ae6cb86f60b89189",
+    "sourceFilename": "マゼンタ髪のナナホ、柔らかな笑顔.png",
+    "asset": "assets/costumes/nanaho.webp"
+  },
+  "sickle": {
+    "sourceLibraryId": "libfile_641aa4bd870c8191937d60f660364d91",
+    "sourceFilename": "黒猫ヘッドホンの静かなアイドル.png",
+    "asset": "assets/costumes/sickle.webp"
+  },
+  "minerva": {
+    "sourceLibraryId": "libfile_68a953dce3c88191a5b4418f17a5a71e",
+    "sourceFilename": "赤髪ハイポニーの静かな歌姫.png",
+    "asset": "assets/costumes/minerva.webp"
+  },
+  "juliet": {
+    "sourceLibraryId": "libfile_dac547a580688191a3bed0d07ee00e43",
+    "sourceFilename": "金髪ポニーテールの洗練アイドル.png",
+    "asset": "assets/costumes/juliet.webp"
+  },
+  "mizuchi": {
+    "sourceLibraryId": "libfile_f70c1b44faa4819187ebdb7a43572c8f",
+    "sourceFilename": "青髪プリンスアイドルの全身ポートレート.png",
+    "asset": "assets/costumes/mizuchi.webp"
+  },
+  "urumi": {
+    "sourceLibraryId": "libfile_c5209d6fb30481918c5e9902482bde2a",
+    "sourceFilename": "眼鏡のウルミ、ダークローズカジュアル.png",
+    "asset": "assets/costumes/urumi.webp"
+  },
+  "madoka": {
+    "sourceLibraryId": "libfile_47df905d12fc8191b4f0b670d5bcc8ab",
+    "sourceFilename": "青髪マドカの自信満々カジュアルポートレート.png",
+    "asset": "assets/costumes/madoka.webp"
+  },
+  "shion": {
+    "sourceLibraryId": "libfile_d5b39f2558a081919acd54f496aa1b6e",
+    "sourceFilename": "笑顔で手を振るトキネ.png",
+    "asset": "assets/costumes/shion.webp"
+  },
+  "nitro": {
+    "sourceLibraryId": "libfile_b6d476c575fc8191aee5da32e35b4bf7",
+    "sourceFilename": "サングラスを乗せた金髪紳士.png",
+    "asset": "assets/costumes/nitro.webp"
+  },
+  "kagami": {
+    "sourceLibraryId": "libfile_c507de2e28a08191bea85d5c45679199",
+    "sourceFilename": "青髪リボンの自信あふれるカジュアル姿.png",
+    "asset": "assets/costumes/kagami.webp"
+  },
+  "homura": {
+    "sourceLibraryId": "libfile_a9b02b02c1b08191a8601b100758cdec",
+    "sourceFilename": "赤髪ポニーテールのウィンク少女.png",
+    "asset": "assets/costumes/homura.webp"
+  },
+  "chris": {
+    "sourceLibraryId": "libfile_4a7420fa35cc81918b23712170a73f77",
+    "sourceFilename": "白髪と赤いマフラーの冬コーデ.png",
+    "asset": "assets/costumes/chris.webp"
+  },
+  "yuu": {
+    "sourceLibraryId": "libfile_3cd5769853f8819198e736d7da94fd30",
+    "sourceFilename": "エビTシャツの元気な少女.png",
+    "asset": "assets/costumes/yuu.webp"
+  },
+  "kazuna": {
+    "sourceLibraryId": "libfile_684feae6948481919cb7e39f7e7720f2",
+    "sourceFilename": "紫髪のカジュアルな挨拶.png",
+    "asset": "assets/costumes/kazuna.webp"
+  },
+  "mio": {
+    "sourceLibraryId": "libfile_3551f60854b88191bd95765a29dadd9b",
+    "sourceFilename": "青髪ツインテールのミオ.png",
+    "asset": "assets/costumes/mio.webp"
+  },
+  "hana": {
+    "sourceLibraryId": "libfile_f9789d81a4348191852c79c79f2382fd",
+    "sourceFilename": "フェドラ帽の銀髪アイドル、ハナ.png",
+    "asset": "assets/costumes/hana.webp"
+  },
+  "kokone": {
+    "sourceLibraryId": "libfile_9566cc24593c8191aee178723c2f40e2",
+    "sourceFilename": "ココネのやさしいカジュアル立ち絵.png",
+    "asset": "assets/costumes/kokone.webp"
+  },
+  "chitose": {
+    "sourceLibraryId": "libfile_339aa08259b48191835abba901f1c252",
+    "sourceFilename": "ふわ髪チトセのリラックスコーデ.png",
+    "asset": "assets/costumes/chitose.webp"
+  },
+  "riri": {
+    "sourceLibraryId": "libfile_6731665593548191b992bd2fed980cac",
+    "sourceFilename": "緑ジャケットのリリ、眼鏡を直す.png",
+    "asset": "assets/costumes/riri.webp"
+  },
+  "rai": {
+    "sourceLibraryId": "libfile_0f7aa0abaed88191a02081fb7592be42",
+    "sourceFilename": "ライの黒髪ツインテール・ボススタイル.png",
+    "asset": "assets/costumes/rai.webp"
+  },
+  "mitama": {
+    "sourceLibraryId": "libfile_e935ed2f31708191b1cdfeecf9497217",
+    "sourceFilename": "白いツインテールのミタマ.png",
+    "asset": "assets/costumes/mitama.webp"
+  },
+  "mitsuha": {
+    "sourceLibraryId": "libfile_c0ba8e14bba88191afc5ecb44ee7131a",
+    "sourceFilename": "ミツハのやさしい立ち姿.png",
+    "asset": "assets/costumes/mitsuha.webp"
+  },
+  "kana": {
+    "sourceLibraryId": "libfile_f91bf33a00908191913c9045572f7554",
+    "sourceFilename": "青カーディガンのカナ、気ままな笑顔.png",
+    "asset": "assets/costumes/kana.webp"
+  },
+  "hakka": {
+    "sourceLibraryId": "libfile_f7e46d316df0819180308dee4c2d0eee",
+    "sourceFilename": "サスペンダー姿のハッカ.png",
+    "asset": "assets/costumes/hakka.webp"
+  },
+  "tenko": {
+    "sourceLibraryId": "libfile_0842ceb0b5808191afcef10928a2fd24",
+    "sourceFilename": "片目隠しのテンコ、深紅シャツの立ち姿.png",
+    "asset": "assets/costumes/tenko.webp"
+  },
+  "chie-kimono": {
+    "sourceLibraryId": "libfile_96be58b08d748191b80caabf2dc8535e",
+    "sourceFilename": "静かな笑みの藍色着物姿.png",
+    "asset": "assets/costumes/chie-kimono.webp"
+  },
+  "kono-kimono": {
+    "sourceLibraryId": "libfile_b5e175fef9c08191b79ca5157d11d083",
+    "sourceFilename": "眼鏡を直す小柄な着物姿.png",
+    "asset": "assets/costumes/kono-kimono.webp"
+  },
+  "miyabi-kimono": {
+    "sourceLibraryId": "libfile_4c7ef003e0a8819185b14f8d39fcd9cb",
+    "sourceFilename": "眼帯のミヤビ、青道着と黒袴.png",
+    "asset": "assets/costumes/miyabi-kimono.webp"
+  },
+  "shio-kimono": {
+    "sourceLibraryId": "libfile_6f0284eda2e481919e10eb6c13bc4b55",
+    "sourceFilename": "紫の着物姿のトキオ.png",
+    "asset": "assets/costumes/shio-kimono.webp"
+  },
+  "misa": {
+    "sourceLibraryId": "libfile_239f7279db088191af7431483a3f49be",
+    "sourceFilename": "眠たげなミサの全身紫コーデ.png",
+    "asset": "assets/costumes/misa.webp"
+  },
+  "hibiki": {
+    "sourceLibraryId": "libfile_6ef207bd62d88191aff32496fe6152b7",
+    "sourceFilename": "白髪と赤い瞳のヒビキ.png",
+    "asset": "assets/costumes/hibiki.webp"
+  },
+  "shiro": {
+    "sourceLibraryId": "libfile_5e776ecaff9881919f560320f9fddfd7",
+    "sourceFilename": "シロの静かな桃髪ポートレート.png",
+    "asset": "assets/costumes/shiro.webp"
+  },
+  "natsume": {
+    "sourceLibraryId": "libfile_56a4839c2c508191a4e7157211cc7926",
+    "sourceFilename": "ヘッドホン姿のナツメ 恒一?.png",
+    "asset": "assets/costumes/natsume.webp"
+  },
+  "mimizuku": {
+    "sourceLibraryId": "libfile_b15fbd570c708191a5e28ef59977ff17",
+    "sourceFilename": "ミミズク、白いポニーテールの黒スーツ姿.png",
+    "asset": "assets/costumes/mimizuku.webp"
+  },
+  "fukurou": {
+    "sourceLibraryId": "libfile_3a981d25e1688191883c97629b47868e",
+    "sourceFilename": "白いスーツのフクロウ.png",
+    "asset": "assets/costumes/fukurou.webp"
+  },
+  "ayame": {
+    "sourceLibraryId": "libfile_82605be9ad088191b066542b74ab06dd",
+    "sourceFilename": "猫耳帽子のいたずらアヤメ.png",
+    "asset": "assets/costumes/ayame.webp"
+  },
+  "machi": {
+    "sourceLibraryId": "libfile_6179f6ca3d4081918f59252ed7e63072",
+    "sourceFilename": "紫コートのマチ.png",
+    "asset": "assets/costumes/machi.webp"
+  },
+  "nina": {
+    "sourceLibraryId": "libfile_01017b18ebac81919773fcdd4f59bce8",
+    "sourceFilename": "ニナのマゼンタチェックスタイル.png",
+    "asset": "assets/costumes/nina.webp"
+  },
+  "moe": {
+    "sourceLibraryId": "libfile_fb5f29f52260819184b66b019aaba3cf",
+    "sourceFilename": "紫のドレスをまとうモエ.png",
+    "asset": "assets/costumes/moe.webp"
+  },
+  "akina": {
+    "sourceLibraryId": "libfile_55daa6c67b708191851b5db581d101a7",
+    "sourceFilename": "オレンジジャケットのアキナ、ウィンクポーズ.png",
+    "asset": "assets/costumes/akina.webp"
+  },
+  "haru": {
+    "sourceLibraryId": "libfile_173b77732e508191a597e94c9dc584ba",
+    "sourceFilename": "紫髪ハルのターコイズドレス姿.png",
+    "asset": "assets/costumes/haru.webp"
+  },
+  "emi": {
+    "sourceLibraryId": "libfile_2089bd9504588191bf57e96d92c93597",
+    "sourceFilename": "黒髪金眼のエミ.png",
+    "asset": "assets/costumes/emi.webp"
+  },
+  "aya": {
+    "sourceLibraryId": "libfile_6c240de8fdd081919ef0a749e2d69ec0",
+    "sourceFilename": "緑シャツのアヤ、全身ポートレート.png",
+    "asset": "assets/costumes/aya.webp"
+  },
+  "hikari": {
+    "sourceLibraryId": "libfile_a92eace552a48191bcda7aa405171b32",
+    "sourceFilename": "金髪ボブのヒカリ、元気な立ち姿.png",
+    "asset": "assets/costumes/hikari.webp"
+  },
+  "kayo": {
+    "sourceLibraryId": "libfile_fe3f00af891881918a28bfa6336bcf93",
+    "sourceFilename": "ネイビーコートのカヨ.png",
+    "asset": "assets/costumes/kayo.webp"
+  }
+}

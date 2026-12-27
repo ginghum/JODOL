@@ -206,7 +206,14 @@
       "bio": "飾らない態度の奥に、夢への強い情熱を秘めるラピスの新星。自分で決めたことには、とことん負けず嫌い。幼馴染の光とは、遠慮のないやり取りを交わす仲。",
       "quote": "見てなよ、今に全部ひっくり返すからさ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kayo.webp",
-      "assetPath": "assets/art/idol-kayo.webp"
+      "assetPath": "assets/art/idol-kayo.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/kayo.webp"
+        }
+      ]
     },
     {
       "id": "hikari",
@@ -221,7 +228,14 @@
       "bio": "喜ぶのも驚くのも、いつだって全力。ちょっと褒められると、たちまち得意顔になってしまう。恵美のレッスンには大騒ぎしつつも、今日も元気に食らいつく！",
       "quote": "今の聞いたか佳代！？　あたし褒められたぞ！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hikari.webp",
-      "assetPath": "assets/art/idol-hikari.webp"
+      "assetPath": "assets/art/idol-hikari.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/hikari.webp"
+        }
+      ]
     },
     {
       "id": "aya",
@@ -236,7 +250,14 @@
       "bio": "気さくで頼れる、ラピスのお姉さん。仲間の小さな頑張りにもよく気がつき、佳代や光の面倒を焼いている。自分のこととなると、少し遠慮しすぎてしまうよう。",
       "quote": "ほら、一回水飲みな？　頑張ってるの、ちゃんと見てたからさ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-aya.webp",
-      "assetPath": "assets/art/idol-aya.webp"
+      "assetPath": "assets/art/idol-aya.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/aya.webp"
+        }
+      ]
     },
     {
       "id": "emi",
@@ -251,7 +272,14 @@
       "bio": "誰よりも高い理想を掲げる、ラピスのリーダー。自分にも仲間にも妥協を許さず、最高のステージを追い求める。その揺るぎない自信と輝きが、観客の視線を惹きつける。",
       "quote": "私を見ていてください。きっと、後悔はさせませんから。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-emi.webp",
-      "assetPath": "assets/art/idol-emi.webp"
+      "assetPath": "assets/art/idol-emi.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/emi.webp"
+        }
+      ]
     },
     {
       "id": "haru",
@@ -266,7 +294,14 @@
       "bio": "憧れは、永遠のアイドル「るるり」。可愛さにも夢にも一切妥協しない、カラフルドリームのリーダー。大好きな仲間たちと、理想のステージを目指して一直線！",
       "quote": "夢みたい、じゃ終わらせないんだからね！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-haru.webp",
-      "assetPath": "assets/art/idol-haru.webp"
+      "assetPath": "assets/art/idol-haru.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/haru.webp"
+        }
+      ]
     },
     {
       "id": "akina",
@@ -281,7 +316,14 @@
       "bio": "楽しいことと刺激的なことが大好きな、頭脳明晰ギャル。気になることにはすぐに飛び込み、どんなときも自分の「好き」に正直。仲間の突飛な思いつきにも、意外と乗り気だったりする。",
       "quote": "いや、好きだからでよくない？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-akina.webp",
-      "assetPath": "assets/art/idol-akina.webp"
+      "assetPath": "assets/art/idol-akina.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/akina.webp"
+        }
+      ]
     },
     {
       "id": "moe",
@@ -296,7 +338,14 @@
       "bio": "おっとり上品な、カラフルドリームのお嬢様。大切な人が喜ぶ顔を見たくて、何かと世話を焼いてしまう。好きになったらとことん一途で、少々張り切りすぎることも。",
       "quote": "わたくしでよろしければ、お話を聞きますわ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-moe.webp",
-      "assetPath": "assets/art/idol-moe.webp"
+      "assetPath": "assets/art/idol-moe.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/moe.webp"
+        }
+      ]
     },
     {
       "id": "nina",
@@ -311,7 +360,14 @@
       "bio": "小さな幸せを見つけるのが上手な、優しい女の子。誰かの話をじっくり聞いてくれるので、仲間からの相談が絶えない。憧れの「るるり」と、大好きな春の夢を応援している。",
       "quote": "あたしはこれが好き……じゃ、だめかな？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-nina.webp",
-      "assetPath": "assets/art/idol-nina.webp"
+      "assetPath": "assets/art/idol-nina.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/nina.webp"
+        }
+      ]
     },
     {
       "id": "machi",
@@ -326,7 +382,14 @@
       "bio": "華やかな舞台の中心に立つ、Anastasiaのリーダー。誇り高く堂々とした姿は、まさに女王様。自由すぎるあやめに振り回されては、いつもの余裕もどこへやら。",
       "quote": "あら、その程度？　随分と自信がおありだったようだけれど。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-machi.webp",
-      "assetPath": "assets/art/idol-machi.webp"
+      "assetPath": "assets/art/idol-machi.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/machi.webp"
+        }
+      ]
     },
     {
       "id": "ayame",
@@ -341,7 +404,14 @@
       "bio": "面白そうなことには目がない、Anastasiaの自由人。麻智をからかうのが大好きで、思いついたいたずらはすぐ実行！　遊び仲間の光と揃うと、ますます賑やかに。",
       "quote": "それ、成功するほうと面白いほう、どっちがいい？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-ayame.webp",
-      "assetPath": "assets/art/idol-ayame.webp"
+      "assetPath": "assets/art/idol-ayame.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/ayame.webp"
+        }
+      ]
     },
     {
       "id": "fukurou",
@@ -356,7 +426,14 @@
       "bio": "優雅な笑顔で周囲をもてなす、Anastasiaのフクロウ。仲間だけのおしゃべりが始まると、誰より楽しそうに輪の中心へ。ついつい話し込んでしまうことも。",
       "quote": "あらやだ、それ本当！？　ちょっと、最初から聞かせてくださる？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-fukurou.webp",
-      "assetPath": "assets/art/idol-fukurou.webp"
+      "assetPath": "assets/art/idol-fukurou.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/fukurou.webp"
+        }
+      ]
     },
     {
       "id": "mimizuku",
@@ -371,7 +448,14 @@
       "bio": "控えめながら、任されたことには一生懸命。うまくできた日は、仲間に褒めてもらえるのをちょっぴり期待している。安心できる相手の前では、意地っ張りな顔も覗かせる。",
       "quote": "ね、ちゃんとできてたでしょ？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mimizuku.webp",
-      "assetPath": "assets/art/idol-mimizuku.webp"
+      "assetPath": "assets/art/idol-mimizuku.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/mimizuku.webp"
+        }
+      ]
     },
     {
       "id": "mizuchi",
@@ -386,7 +470,14 @@
       "bio": "小さな身体に、誰もが振り向く存在感。仲間の可能性を信じ、大きな夢へと導くワレソラのリーダー。自分の魅力にも自信たっぷりで、気づけば誰もがそのペースに。",
       "quote": "見惚れていたのかな？　いいよ。君に見せるための私でもあるんだから。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mizuchi.webp",
-      "assetPath": "assets/art/idol-mizuchi.webp"
+      "assetPath": "assets/art/idol-mizuchi.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/mizuchi.webp"
+        }
+      ]
     },
     {
       "id": "juliet",
@@ -401,7 +492,14 @@
       "bio": "自分磨きと海外旅行に夢中な、女の子。本名は友里恵だけれど、呼ぶときはぜひ「ジュリエット」で。旅の話に花が咲けば、いつの間にか別の話へ脱線中。",
       "quote": "ふふん、見ました？　今の、なかなかできることじゃありませんよ？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-juliet.webp",
-      "assetPath": "assets/art/idol-juliet.webp"
+      "assetPath": "assets/art/idol-juliet.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/juliet.webp"
+        }
+      ]
     },
     {
       "id": "minerva",
@@ -416,7 +514,14 @@
       "bio": "格式高いジョンソン一族の出身。蛟と友里恵がはしゃぎすぎたら、そっとたしなめるしっかり者。楽しみは午後3時のティータイムで、お菓子のない日だけは少しご機嫌斜め。",
       "quote": "お茶は用意してあります。お話なら、座ってからでよろしいでしょう。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-minerva.webp",
-      "assetPath": "assets/art/idol-minerva.webp"
+      "assetPath": "assets/art/idol-minerva.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/minerva.webp"
+        }
+      ]
     },
     {
       "id": "natsume",
@@ -431,7 +536,14 @@
       "bio": "楽しいことも、感動したことも、誰かと分かち合いたい！　ひらめきいっぱいの言葉と音楽で、仲間を巻き込むムードメーカー。しろと一緒に、今日も新しい音を探している。",
       "quote": "ひらめきぽん！　今の、もう一回やってみよ！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-natsume.webp",
-      "assetPath": "assets/art/idol-natsume.webp"
+      "assetPath": "assets/art/idol-natsume.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/natsume.webp"
+        }
+      ]
     },
     {
       "id": "shiro",
@@ -446,7 +558,14 @@
       "bio": "口数は少ないけれど、表現へのこだわりは人一倍。大好きな絵や音楽を通して、自分の世界を描き出す。夏芽と一緒にいるときには、ふと素直になれないことも。",
       "quote": "夏芽ちゃん、今のところ、もう一回。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-shiro.webp",
-      "assetPath": "assets/art/idol-shiro.webp"
+      "assetPath": "assets/art/idol-shiro.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/shiro.webp"
+        }
+      ]
     },
     {
       "id": "hibiki",
@@ -461,7 +580,14 @@
       "bio": "音楽と一緒に、いつだって全力で楽しむjukeboxの姉貴分。豪快な勢いで仲間を引っ張り、困ったときには頼もしく受け止める。美沙の隣は、ちょっと甘えたくなる特等席。",
       "quote": "上手い下手はあと！　まず声、出してみろって！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hibiki.webp",
-      "assetPath": "assets/art/idol-hibiki.webp"
+      "assetPath": "assets/art/idol-hibiki.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/hibiki.webp"
+        }
+      ]
     },
     {
       "id": "misa",
@@ -476,7 +602,14 @@
       "bio": "穏やかな笑顔と、どこか気怠げな雰囲気が印象的。仲間がひと息つける時間を大切にする、jukeboxのお姉さん。響と同じ音楽を楽しむひとときが、何よりのお気に入り。",
       "quote": "うふふ……今日は、何から始めようかしら。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-misa-v2.webp",
-      "assetPath": "assets/art/idol-misa-v2.webp"
+      "assetPath": "assets/art/idol-misa-v2.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/misa.webp"
+        }
+      ]
     },
     {
       "id": "shio",
@@ -491,7 +624,19 @@
       "bio": "気の向くままに、ふらりと寄り道するおてんば娘。時尾のお誘いで始まる一日は、いつも予定どおりにいかない。今、いちばん夢中になっている遊びはアイドル活動。",
       "quote": "千詠姉、もう帰っちゃうの？　僕、まだ一緒にいたいんだけどな。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-shio.webp",
-      "assetPath": "assets/art/idol-shio.webp"
+      "assetPath": "assets/art/idol-shio.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服（カジュアル）",
+          "image": "assets/costumes/shio.webp"
+        },
+        {
+          "id": "kimono",
+          "label": "私服（和装）",
+          "image": "assets/costumes/shio-kimono.webp"
+        }
+      ]
     },
     {
       "id": "miyabi",
@@ -506,7 +651,19 @@
       "bio": "薙刀で全国に名を馳せる、鍛錬に余念のない実力者。時尾のそばを離れると、たいてい修行に励んでいる。勉強と素直になることは苦手で、友達づくりにも少々苦戦中。",
       "quote": "時尾様、お出かけでしたら私もお供します。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-miyabi.webp",
-      "assetPath": "assets/art/idol-miyabi.webp"
+      "assetPath": "assets/art/idol-miyabi.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服（カジュアル）",
+          "image": "assets/costumes/miyabi.webp"
+        },
+        {
+          "id": "kimono",
+          "label": "私服（和装）",
+          "image": "assets/costumes/miyabi-kimono.webp"
+        }
+      ]
     },
     {
       "id": "kono",
@@ -521,7 +678,19 @@
       "bio": "忙しい毎日もてきぱき切り盛りする、幽玄物語の頼れる世話役。時尾のお目付け役として、今日も気苦労が絶えない。仕事のあとのお酒を楽しみに、もうひと頑張り。",
       "quote": "その前に、今日の予定を忘れてはおらんかの？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kono.webp",
-      "assetPath": "assets/art/idol-kono.webp"
+      "assetPath": "assets/art/idol-kono.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服（カジュアル）",
+          "image": "assets/costumes/kono.webp"
+        },
+        {
+          "id": "kimono",
+          "label": "私服（和装）",
+          "image": "assets/costumes/kono-kimono.webp"
+        }
+      ]
     },
     {
       "id": "chie",
@@ -536,7 +705,19 @@
       "bio": "手芸とおしゃれが好きな、控えめなお嬢さん。洋服の話題になると、豊富な知識で相談に乗ってくれる。ステージに立つと、普段の姿からは想像できない艶やかさで観客を魅了する。",
       "quote": "すみません……でも、ここだけは、譲れません。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-chie.webp",
-      "assetPath": "assets/art/idol-chie.webp"
+      "assetPath": "assets/art/idol-chie.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服（カジュアル）",
+          "image": "assets/costumes/chie.webp"
+        },
+        {
+          "id": "kimono",
+          "label": "私服（和装）",
+          "image": "assets/costumes/chie-kimono.webp"
+        }
+      ]
     },
     {
       "id": "hakka",
@@ -551,7 +732,14 @@
       "bio": "極楽町を駆け回る、元気なガキ大将。面白そうなことなら、誰よりも先に飛び込んでいく。頼もしくて、ちょっと無茶。仲間と一緒なら、今日も町じゅうを賑やかに！",
       "quote": "やるからには派手にいこうぜ！　その方が面白いじゃねえの！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hakka.webp",
-      "assetPath": "assets/art/idol-hakka.webp"
+      "assetPath": "assets/art/idol-hakka.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/hakka.webp"
+        }
+      ]
     },
     {
       "id": "tenko",
@@ -566,7 +754,14 @@
       "bio": "実家の惣菜屋で料理の腕を振るう、極楽天の天子。普段は面倒くさがりでも、歴史やオカルトの話ならいくらでも。誰かが笑ってくれるなら、アイドルも案外悪くないらしい。",
       "quote": "誰かが笑顔になってくれてんなら、別に悪くないねぇ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-tenko.webp",
-      "assetPath": "assets/art/idol-tenko.webp"
+      "assetPath": "assets/art/idol-tenko.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/tenko.webp"
+        }
+      ]
     },
     {
       "id": "kana",
@@ -581,7 +776,14 @@
       "bio": "いつもにこにこ、肩の力が抜けた自然体。仲間の相談には意外なほど的確な答えを返してくれる。けれど自分のことになると、やっぱり「なるようになる」らしい。",
       "quote": "うーん、自分で考えた方がいいんじゃないかな～。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kana.webp",
-      "assetPath": "assets/art/idol-kana.webp"
+      "assetPath": "assets/art/idol-kana.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/kana.webp"
+        }
+      ]
     },
     {
       "id": "mitsuha",
@@ -596,7 +798,14 @@
       "bio": "極楽町の町長の娘で、町と仲間が大好き。みんなのためになることを考えては、こつこつ頑張るしっかり者。白花たちの賑やかさを支えながら、町へ笑顔を届ける。",
       "quote": "私たちなら、きっと極楽町をもっと素敵な場所にできますよ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mitsuha.webp",
-      "assetPath": "assets/art/idol-mitsuha.webp"
+      "assetPath": "assets/art/idol-mitsuha.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/mitsuha.webp"
+        }
+      ]
     },
     {
       "id": "mitama",
@@ -611,7 +820,14 @@
       "bio": "三葉のことが大好きな、甘えん坊の女の子。少しでも役に立ちたくて、今日も一生懸命。白花に「チビ」と呼ばれると、負けじと声を張り上げる。",
       "quote": "チビじゃないもん！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mitama.webp",
-      "assetPath": "assets/art/idol-mitama.webp"
+      "assetPath": "assets/art/idol-mitama.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/mitama.webp"
+        }
+      ]
     },
     {
       "id": "shion",
@@ -626,7 +842,14 @@
       "bio": "会いたい人も、やりたいことも、いっぱい！　誰とでもすぐに距離を縮める、元気いっぱいのリーダー。一度会った観客の顔はよく覚えていて、再会にはとびきりの笑顔を見せる。",
       "quote": "ねえねえ、次あっち行こ！　円も潤美も一緒！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-shion.webp",
-      "assetPath": "assets/art/idol-shion.webp"
+      "assetPath": "assets/art/idol-shion.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/shion.webp"
+        }
+      ]
     },
     {
       "id": "madoka",
@@ -641,7 +864,14 @@
       "bio": "楽しいことに目がない、forbidoom!のいたずら者。潤美にちょっかいを出しては、時音も交えて大騒ぎ。誰かのいい反応を見ると、ますます面白がってしまう。",
       "quote": "ワイ何も言うてへんやろ！　勝手に自爆しただけやんけ！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-madoka.webp",
-      "assetPath": "assets/art/idol-madoka.webp"
+      "assetPath": "assets/art/idol-madoka.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/madoka.webp"
+        }
+      ]
     },
     {
       "id": "urumi",
@@ -656,7 +886,14 @@
       "bio": "周りの目が気になって、つい意地を張ってしまう女の子。からかってくる円とは、顔を合わせれば口喧嘩。それでも時音に呼ばれれば、今日も揃って出かけていく。",
       "quote": "うれしかったわけじゃないのよ……！　勝手に決めつけないで！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-urumi.webp",
-      "assetPath": "assets/art/idol-urumi.webp"
+      "assetPath": "assets/art/idol-urumi.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/urumi.webp"
+        }
+      ]
     },
     {
       "id": "rai",
@@ -671,7 +908,14 @@
       "bio": "思い立ったら、考えるより先に出発！　無茶なお誘いで全員を連れ出す、RedSpriteのリーダー。仲間を巻き込みながら、いつだって一番面白い場所へ。",
       "quote": "おい、全員出るぞ！　歩きながら決めりゃいいだろ！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-rai.webp",
-      "assetPath": "assets/art/idol-rai.webp"
+      "assetPath": "assets/art/idol-rai.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/rai.webp"
+        }
+      ]
     },
     {
       "id": "riri",
@@ -686,7 +930,14 @@
       "bio": "RedSpriteの作戦を支える、頭の切れるしっかり者。雷の無茶には呆れつつも、結局付き合ってしまう。人を食った余裕たっぷりの態度も、肝心なところで台無しになることが。",
       "quote": "そこまで仰るなら、お付き合いしてあげますよ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-riri.webp",
-      "assetPath": "assets/art/idol-riri.webp"
+      "assetPath": "assets/art/idol-riri.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/riri.webp"
+        }
+      ]
     },
     {
       "id": "chitose",
@@ -701,7 +952,14 @@
       "bio": "できることなら、のんびり過ごしていたい。でも、いざ勝負となれば話は別。眠たげな顔のまま、ここぞというところをさらっていく、頼もしい実力者。",
       "quote": "ん～、面倒だね～。でも、負けてあげる気はないよ～。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-chitose.webp",
-      "assetPath": "assets/art/idol-chitose.webp"
+      "assetPath": "assets/art/idol-chitose.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/chitose.webp"
+        }
+      ]
     },
     {
       "id": "kokone",
@@ -716,7 +974,14 @@
       "bio": "アイドルの話なら、何時間だって夢中になれる女の子。急なお誘いには慌ててしまうけれど、大好きなものへの想いは誰にも負けない。一歩ずつ、憧れのステージへ。",
       "quote": "待って待って、行く！　行くから！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kokone.webp",
-      "assetPath": "assets/art/idol-kokone.webp"
+      "assetPath": "assets/art/idol-kokone.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/kokone.webp"
+        }
+      ]
     },
     {
       "id": "hana",
@@ -731,7 +996,14 @@
       "bio": "華やかな笑顔で観客を迎える、ファンファレの王子様。仲間の前でも格好よく決めたいけれど、思わぬ出来事には大慌て。頼られるほど張り切って、空回りすることも。",
       "quote": "よく来てくれたね……。さあ、一緒に楽しもうじゃないか！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hana.webp",
-      "assetPath": "assets/art/idol-hana.webp"
+      "assetPath": "assets/art/idol-hana.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/hana.webp"
+        }
+      ]
     },
     {
       "id": "kazuna",
@@ -746,7 +1018,14 @@
       "bio": "仲間を優しく見守る、のんびり屋のお姉さん。歌を届ける時間を大切にしながら、華と一緒にチームを支える。人の話をすぐ信じてしまい、冗談にも大真面目。",
       "quote": "あら、そうなのね～。教えてくれてありがとう。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kazuna.webp",
-      "assetPath": "assets/art/idol-kazuna.webp"
+      "assetPath": "assets/art/idol-kazuna.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/kazuna.webp"
+        }
+      ]
     },
     {
       "id": "mio",
@@ -761,7 +1040,14 @@
       "bio": "静かな佇まいの、ファンファレの澪。嬉しいことも譲れないことも、飾らずまっすぐに伝える。一つできたら、もう一つ。自分の歩幅で、今日も練習を重ねている。",
       "quote": "まだ、できない。前よりはできる。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mio.webp",
-      "assetPath": "assets/art/idol-mio.webp"
+      "assetPath": "assets/art/idol-mio.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/mio.webp"
+        }
+      ]
     },
     {
       "id": "yuu",
@@ -776,7 +1062,14 @@
       "bio": "人懐っこくて、細かいことは気にしない。気づけば相手の懐に入り込んでいる、ファンファレの自由人。クリスを誘ってお出かけするのも、楽しみのひとつ。",
       "quote": "あかんかったら、そんとき考えたらええやん！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-yuu.webp",
-      "assetPath": "assets/art/idol-yuu.webp"
+      "assetPath": "assets/art/idol-yuu.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/yuu.webp"
+        }
+      ]
     },
     {
       "id": "chris",
@@ -791,7 +1084,14 @@
       "bio": "少し遠慮がちで、動物が大好き。困っている誰かを見ると、放っておけずに駆け寄ってしまう。釉とはいつも仲良しで、一緒のお出かけを楽しんでいる。",
       "quote": "……うん、気になっていたわ。……一緒に見てくれるかしら？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-chris.webp",
-      "assetPath": "assets/art/idol-chris.webp"
+      "assetPath": "assets/art/idol-chris.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/chris.webp"
+        }
+      ]
     },
     {
       "id": "kagami",
@@ -806,7 +1106,14 @@
       "bio": "曲がったことは見過ごせない、ジャスティ3Zのしっかり者。勢い任せの焔と、何かとずれているにとろに振り回される日々。それでも、この三人ならと仲間を信じている。",
       "quote": "いや、アウトっしょ、それは。見逃すわけないじゃん。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kagami.webp",
-      "assetPath": "assets/art/idol-kagami.webp"
+      "assetPath": "assets/art/idol-kagami.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/kagami.webp"
+        }
+      ]
     },
     {
       "id": "homura",
@@ -821,7 +1128,14 @@
       "bio": "憧れの「ももちゃん」のように、みんなを笑顔にしたい！　思い込みで突っ走ってしまうことも多いけれど、その一生懸命さは誰にも負けない。元気いっぱいのリーダー。",
       "quote": "難しいことはわかんないけど、あの子が泣いてるのはわかるにょ！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-homura.webp",
-      "assetPath": "assets/art/idol-homura.webp"
+      "assetPath": "assets/art/idol-homura.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/homura.webp"
+        }
+      ]
     },
     {
       "id": "nitro",
@@ -836,7 +1150,14 @@
       "bio": "ものづくりが得意な、ジャスティ3Zの技術担当。仲間たちを穏やかに見守っているようで、ときどき思いがけない方向へ話を進めてしまう。本人は、いたって真剣。",
       "quote": "二人とも、続きは座ってからにしない？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-nitro.webp",
-      "assetPath": "assets/art/idol-nitro.webp"
+      "assetPath": "assets/art/idol-nitro.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/nitro.webp"
+        }
+      ]
     },
     {
       "id": "mimino",
@@ -851,7 +1172,14 @@
       "bio": "何かと自分を低く見てしまう、控えめな女の子。励ますつもりの言葉が、なぜか相手をむっとさせることも。仲間にからかわれながらも、めげずに活動を頑張っている。",
       "quote": "私なんかのファンをしてるなんて、あなたもよっぽど物好きですね……。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mimino.webp",
-      "assetPath": "assets/art/idol-mimino.webp"
+      "assetPath": "assets/art/idol-mimino.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/mimino.webp"
+        }
+      ]
     },
     {
       "id": "hotaru",
@@ -866,7 +1194,14 @@
       "bio": "いつもにこやかで、物事はとことん理詰め。曖昧な話では、なかなか納得してくれない。柔らかな笑顔に安心していると、鋭いひと言にどきりとさせられるかも。",
       "quote": "ええ、それで？　証拠ですよ、証拠。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hotaru.webp",
-      "assetPath": "assets/art/idol-hotaru.webp"
+      "assetPath": "assets/art/idol-hotaru.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/hotaru.webp"
+        }
+      ]
     },
     {
       "id": "hataori",
@@ -881,7 +1216,14 @@
       "bio": "豪快な笑い声がよく響く、PRISMのにぎやか担当。仲間と騒ぐ時間が大好きで、ライブも思いきり楽しんでいる。大切な相手のためなら、真っ先に駆けつける頼もしさも。",
       "quote": "ギャハハ！　今日のライブも最高に暴れられそうじゃん！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hataori.webp",
-      "assetPath": "assets/art/idol-hataori.webp"
+      "assetPath": "assets/art/idol-hataori.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/hataori.webp"
+        }
+      ]
     },
     {
       "id": "nanaho",
@@ -896,7 +1238,14 @@
       "bio": "甘い言葉で心をくすぐる、PRISMの王子様。誰にでも親しげに接しては、あっという間に距離を縮めてしまう。優雅な微笑みも、あなたを見つめる眼差しも、とびきり甘く。",
       "quote": "今日も君の視線、俺が全部独り占めしていいよね？",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-nanaho.webp",
-      "assetPath": "assets/art/idol-nanaho.webp"
+      "assetPath": "assets/art/idol-nanaho.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/nanaho.webp"
+        }
+      ]
     },
     {
       "id": "maimai",
@@ -911,7 +1260,14 @@
       "bio": "走ることと体を動かすことが大好き。難しいことを考えるより、まずやってみたい元気娘。人懐っこい笑顔と持ち前の体力で、賑やかな仲間たちと今日も全力で楽しむ！",
       "quote": "終わったら、みんなでご飯食べに行こうぜ！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-maimai.webp",
-      "assetPath": "assets/art/idol-maimai.webp"
+      "assetPath": "assets/art/idol-maimai.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/maimai.webp"
+        }
+      ]
     },
     {
       "id": "queen",
@@ -926,7 +1282,14 @@
       "bio": "気品ある佇まいが目を引く、PRISMの副リーダー。自分にも周りにも求めるものは高く、美しさへの妥協はしない。アゲハを支えながら、会場を魅了するステージへ。",
       "quote": "私のステージへようこそ。極上の夢を見せてあげるわ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-queen.webp",
-      "assetPath": "assets/art/idol-queen.webp"
+      "assetPath": "assets/art/idol-queen.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/queen.webp"
+        }
+      ]
     },
     {
       "id": "dragon",
@@ -941,7 +1304,14 @@
       "bio": "喧嘩腰に見えて、気持ちはどこまでもまっすぐ。嘘や媚びは大嫌いで、大切な仲間のためなら真っ向勝負。アゲハを「姉貴」と慕い、今日もその隣で気合い十分。",
       "quote": "てめーらの声援、ちゃんと届いてるぜ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-dragon.webp",
-      "assetPath": "assets/art/idol-dragon.webp"
+      "assetPath": "assets/art/idol-dragon.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/dragon.webp"
+        }
+      ]
     },
     {
       "id": "ichiru",
@@ -956,7 +1326,14 @@
       "bio": "頼まれたことは、最後まできちんと。緊張であたふたしながらも、チームの仕事を支える頑張り屋。賑やかな仲間たちをまとめようと、つい背伸びをしてしまうことも。",
       "quote": "だ、大丈夫です。こちらの確認は私が……！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-ichiru.webp",
-      "assetPath": "assets/art/idol-ichiru.webp"
+      "assetPath": "assets/art/idol-ichiru.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/ichiru.webp"
+        }
+      ]
     },
     {
       "id": "iehime",
@@ -971,7 +1348,14 @@
       "bio": "憧れの姉「るるり」を目指して、今日も練習に余念がない。小さな身体に大きな自信を詰め込んだ、負けず嫌いの努力家。人前では強気でも、褒められると少し照れくさい。",
       "quote": "誰よりも練習してるんだから、一番に決まってるでしょ！",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-iehime.webp",
-      "assetPath": "assets/art/idol-iehime.webp"
+      "assetPath": "assets/art/idol-iehime.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/iehime.webp"
+        }
+      ]
     },
     {
       "id": "sickle",
@@ -986,7 +1370,14 @@
       "bio": "静かに仲間のそばにいる、PRISMのシックル。おしゃべりは得意ではないけれど、歌うときの表情はとても豊か。アゲハたちと過ごす、穏やかなひとときが好き。",
       "quote": "……おはなしするのは、にがて。だから、歌う。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-sickle.webp",
-      "assetPath": "assets/art/idol-sickle.webp"
+      "assetPath": "assets/art/idol-sickle.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/sickle.webp"
+        }
+      ]
     },
     {
       "id": "ageha",
@@ -1001,7 +1392,14 @@
       "bio": "ひとりひとりに寄り添う、PRISMのリーダー。個性豊かな仲間たちを受け止めて、大きな夢へと歩んでいく。柔らかな笑顔の奥には、ステージへの揺るぎない情熱がある。",
       "quote": "私の夢を一緒に信じてくれる、あなたがいるからだよ。",
       "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-ageha.webp",
-      "assetPath": "assets/art/idol-ageha.webp"
+      "assetPath": "assets/art/idol-ageha.webp",
+      "costumes": [
+        {
+          "id": "casual",
+          "label": "私服",
+          "image": "assets/costumes/ageha.webp"
+        }
+      ]
     }
   ]
 }

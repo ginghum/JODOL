@@ -1,4 +1,4 @@
-import { readFile, writeFile, mkdir, rm, copyFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, rm, copyFile, cp } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -15,6 +15,7 @@ const link = (prefix, destination) => prefix + destination;
 await rm(out, { recursive: true, force: true });
 await mkdir(path.join(out, 'assets'), { recursive: true });
 await Promise.all(['styles.css', 'app.js', 'favicon.svg'].map(f => copyFile(path.join(root, 'src', f), path.join(out, 'assets', f))));
+await cp(path.join(root, 'src/assets'), path.join(out, 'assets'), { recursive: true });
 await writeFile(path.join(out, '.nojekyll'), '');
 
 function shell({ title, description, content, prefix = './', section = '', canonical = '' }) {
@@ -69,7 +70,9 @@ await writeFile(path.join(out, 'teams/index.html'), shell({ title: 'TEAMS｜JODO
 for (const c of data.characters) {
   const t = teamById.get(c.team), members = t.members.map(id => byId.get(id));
   const idx = members.indexOf(c), previous = members[(idx + members.length - 1) % members.length], next = members[(idx + 1) % members.length];
-  const content = `<div class="breadcrumb"><a href="../../">TOP</a><span>/</span><a href="../">IDOLS</a><span>/</span><span>${e(c.short)}</span></div><section class="profile" style="--member:${c.color};--team:${t.color}"><div class="profile-art"><div class="profile-orbit" aria-hidden="true"></div><span class="profile-number" aria-hidden="true">${String(c.number).padStart(2, '0')}</span><img src="${c.image}" alt="${e(c.name)}・ステージ衣装の全身立ち絵" fetchpriority="high" width="733" height="1100"><span class="art-label">STAGE COSTUME</span></div><div class="profile-content"><a class="profile-team" href="../../teams/${t.id}/">${e(t.name)} ${arrow}</a><p class="profile-tagline">${e(c.tagline)}</p><h1>${e(c.name)}</h1>${c.name !== c.short ? `<p class="profile-alias">${e(c.short)}</p>` : ''}<blockquote>${e(c.quote)}</blockquote><p class="profile-bio">${e(c.bio)}</p><dl class="profile-data"><div><dt>身長</dt><dd>${c.height}<small>cm</small></dd></div><div><dt>カップ</dt><dd>${c.cup}</dd></div><div class="agency-data"><dt>所属事務所</dt><dd>${e(t.agency)}</dd></div></dl></div></section>
+  const costumes = [{ id: 'stage', label: 'ステージ衣装', image: c.image }, ...(c.costumes || [])];
+  const portrait = `<div class="profile-visual" data-costume-viewer><div class="profile-art"><div class="profile-orbit" aria-hidden="true"></div><span class="profile-number" aria-hidden="true">${String(c.number).padStart(2, '0')}</span>${costumes.map((costume, i) => `<img id="portrait-${costume.id}" src="${i ? '../../' + costume.image : costume.image}" alt="${e(c.name)}・${e(costume.label)}の全身立ち絵" data-costume-image="${costume.id}" width="${i ? 800 : 733}" height="${i ? 1200 : 1100}" ${i ? 'hidden loading="lazy"' : 'fetchpriority="high"'}>`).join('')}<span class="art-label" data-costume-label role="status" aria-live="polite">ステージ衣装</span></div><div class="costume-switcher" role="group" aria-label="${e(c.name)}の衣装切り替え" hidden>${costumes.map((costume, i) => `<button type="button" data-costume="${costume.id}" data-costume-label="${e(costume.label)}" aria-controls="portrait-${costume.id}" aria-pressed="${!i}">${e(costume.label)}</button>`).join('')}</div></div>`;
+  const content = `<div class="breadcrumb"><a href="../../">TOP</a><span>/</span><a href="../">IDOLS</a><span>/</span><span>${e(c.short)}</span></div><section class="profile" style="--member:${c.color};--team:${t.color}">${portrait}<div class="profile-content"><a class="profile-team" href="../../teams/${t.id}/">${e(t.name)} ${arrow}</a><p class="profile-tagline">${e(c.tagline)}</p><h1>${e(c.name)}</h1>${c.name !== c.short ? `<p class="profile-alias">${e(c.short)}</p>` : ''}<blockquote>${e(c.quote)}</blockquote><p class="profile-bio">${e(c.bio)}</p><dl class="profile-data"><div><dt>身長</dt><dd>${c.height}<small>cm</small></dd></div><div><dt>カップ</dt><dd>${c.cup}</dd></div><div class="agency-data"><dt>所属事務所</dt><dd>${e(t.agency)}</dd></div></dl></div></section>
 <nav class="profile-navigation" aria-label="同じチームの前後のメンバー"><a href="../${previous.id}/"><span>← PREV</span>${e(previous.short)}</a><a class="back-index" href="../?team=${t.id}">チームの一覧へ <span aria-hidden="true">▦</span></a><a href="../${next.id}/">${e(next.short)}<span>NEXT →</span></a></nav>
 <section class="section related-section"><div class="section-heading"><div><p class="eyebrow">TEAM MEMBERS</p><h2>${e(t.name)}</h2></div><a class="text-link" href="../../teams/${t.id}/">チームを見る ${arrow}</a></div><div class="idol-grid related-grid">${members.filter(m => m.id !== c.id).map(m => card(m, '../../')).join('')}</div></section>`;
   await mkdir(path.join(out, 'idols', c.id), { recursive: true });
