@@ -90,7 +90,7 @@ test('all generated internal links, scripts, stylesheets and hash targets resolv
 });
 
 test('author-only history, secrets, numeric ages and romance diagrams never enter public copy', async () => {
-  const forbidden = /研究所|虐待|洗脳|暗殺|クローン|監禁|放火|刺され|殺害|呪い|記憶リセット|元恋人|人間恐怖症|サイコパス|恋愛感情|自分を見捨て|(?:\d+\s*[歳才])|推定胸囲/;
+  const forbidden = /研究所|虐待|洗脳|暗殺|クローン|監禁|放火|刺され|殺害|呪い|記憶リセット|元恋人|人間恐怖症|サイコパス|恋愛感情|自分を見捨て|幼少期|幼い頃|(?:\d+\s*[歳才])|推定胸囲/;
   assert.doesNotMatch(JSON.stringify(data), forbidden);
   for (const file of htmlFiles) assert.doesNotMatch(await readFile(file, 'utf8'), forbidden, file);
 });
