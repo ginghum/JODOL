@@ -1,0 +1,1223 @@
+{
+  "title": "JODOL",
+  "assetSource": {
+    "repository": "ginghum/IDOL",
+    "commit": "a6025e0b5c8d026ba87b36a93d6a5fac7e492d34"
+  },
+  "teams": [
+    {
+      "id": "lapis",
+      "name": "LapisLazuli",
+      "reading": "ラピスラズリ",
+      "agency": "キラメキプロダクション",
+      "color": "#8fa6ff",
+      "tagline": "宝石のように、きらめきを磨いて。",
+      "intro": "それぞれの色を重ねて、ひとつの輝きへ。気鋭の4人が届ける、気高く鮮やかなステージ。",
+      "members": [
+        "kayo",
+        "hikari",
+        "aya",
+        "emi"
+      ]
+    },
+    {
+      "id": "colorful-dream",
+      "name": "カラフルドリーム",
+      "reading": "カラフルドリーム",
+      "agency": "キラメキプロダクション",
+      "color": "#f0a2cd",
+      "tagline": "大好きな夢を、いっしょに。",
+      "intro": "可愛さも、ときめきも、わがままも。気心の知れた4人が、カラフルな夢をいっぱいに広げる。",
+      "members": [
+        "haru",
+        "akina",
+        "moe",
+        "nina"
+      ]
+    },
+    {
+      "id": "anastasia",
+      "name": "Anastasia",
+      "reading": "アナスタシア",
+      "agency": "キラメキプロダクション",
+      "color": "#d4b5ec",
+      "tagline": "その視線まで、私たちのもの。",
+      "intro": "優雅な佇まいに、自由な個性。4人それぞれの魅力が響き合う、華麗なステージ。",
+      "members": [
+        "machi",
+        "ayame",
+        "fukurou",
+        "mimizuku"
+      ]
+    },
+    {
+      "id": "waresora",
+      "name": "我らの声はあの宇宙に届く。",
+      "reading": "ワレソラ",
+      "agency": "キラメキプロダクション",
+      "color": "#aabaff",
+      "tagline": "星々の先まで、この歌を。",
+      "intro": "堂々たるパフォーマンスと、星空を思わせる装い。3人の存在感が、広い舞台を満たしていく。",
+      "members": [
+        "mizuchi",
+        "juliet",
+        "minerva"
+      ]
+    },
+    {
+      "id": "jukebox",
+      "name": "jukebox",
+      "reading": "ジュクボ",
+      "agency": "トワイライト",
+      "color": "#d9a3eb",
+      "tagline": "心が鳴ったら、そこがステージ。",
+      "intro": "トイ・ボックスとジャンク・ジャック。2組の音楽が出会って生まれた、熱く自由な4人組。",
+      "members": [
+        "natsume",
+        "shiro",
+        "hibiki",
+        "misa"
+      ]
+    },
+    {
+      "id": "yugen",
+      "name": "幽玄物語",
+      "reading": "ゆうげんものがたり",
+      "agency": "トワイライト",
+      "color": "#9fc9bb",
+      "tagline": "しなやかに、心をさらって。",
+      "intro": "和の美しさと、4人の個性が織りなす世界。一瞬の表情まで見つめたくなるステージを届ける。",
+      "members": [
+        "shio",
+        "miyabi",
+        "kono",
+        "chie"
+      ]
+    },
+    {
+      "id": "gokurakuten",
+      "name": "極楽天",
+      "reading": "ごくらくてん",
+      "agency": "トワイライト",
+      "color": "#e5b96f",
+      "tagline": "笑顔が集まる、この場所で。",
+      "intro": "極楽町を盛り上げる5人組。にぎやかで、あたたかくて、ちょっと騒がしい。今日も町へ元気をお届け。",
+      "members": [
+        "hakka",
+        "tenko",
+        "kana",
+        "mitsuha",
+        "mitama"
+      ]
+    },
+    {
+      "id": "forbidoom",
+      "name": "forbidoom!",
+      "reading": "フォビドゥーム",
+      "agency": "トワイライト",
+      "color": "#f19caa",
+      "tagline": "退屈なんて、させないよ！",
+      "intro": "ぐいぐい進む時音と、賑やかな円と潤美。赤と黒をまとった3人が、会場を自由に駆け回る。",
+      "members": [
+        "shion",
+        "madoka",
+        "urumi"
+      ]
+    },
+    {
+      "id": "redsprite",
+      "name": "RedSprite",
+      "reading": "せきらい",
+      "agency": "シアターステージ",
+      "color": "#f18e80",
+      "tagline": "この熱に、ついてこい。",
+      "intro": "勢い抜群の4人が、ステージへ飛び込む。大胆で、騒がしくて、目が離せない。全力のライブを体感して。",
+      "members": [
+        "rai",
+        "riri",
+        "chitose",
+        "kokone"
+      ]
+    },
+    {
+      "id": "fanfare",
+      "name": "Funk-Fan-Fare",
+      "reading": "ファンファレ",
+      "agency": "シアターステージ",
+      "color": "#bca8ed",
+      "tagline": "ようこそ、夢の幕開けへ。",
+      "intro": "華やかな装いで迎える、5人のショータイム。格好よさと可愛らしさ、個性の違いも楽しめるステージ。",
+      "members": [
+        "hana",
+        "kazuna",
+        "mio",
+        "yuu",
+        "chris"
+      ]
+    },
+    {
+      "id": "justice",
+      "name": "ジャスティ3Z",
+      "reading": "ジャスティスリーゼット",
+      "agency": "シアターステージ",
+      "color": "#edbb7e",
+      "tagline": "笑顔を守る、私たちの出番！",
+      "intro": "赤・青・黄の3人が届ける、ヒーローのようなステージ。にぎやかな掛け合いにも注目。",
+      "members": [
+        "kagami",
+        "homura",
+        "nitro"
+      ]
+    },
+    {
+      "id": "prism",
+      "name": "PRISM",
+      "reading": "プリズム",
+      "agency": "シアターステージ",
+      "color": "#c6b4ef",
+      "tagline": "11の色が、ひとつの光に。",
+      "intro": "アゲハを中心に集まった11人。虹色にきらめく衣装と、ひとりひとり違う魅力が、ステージを彩る。",
+      "members": [
+        "mimino",
+        "hotaru",
+        "hataori",
+        "nanaho",
+        "maimai",
+        "queen",
+        "dragon",
+        "ichiru",
+        "iehime",
+        "sickle",
+        "ageha"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "kayo",
+      "number": 1,
+      "name": "小鳥遊佳代",
+      "short": "佳代",
+      "height": 161,
+      "cup": "C",
+      "team": "lapis",
+      "color": "#6179ed",
+      "tagline": "夢を、自分の手で。",
+      "bio": "少し気だるげで、負けん気の強い女の子。夢に向かって自分の足で進む。光とは気の置けない幼馴染。",
+      "quote": "見てなよ、今に全部ひっくり返すからさ。",
+      "tags": [
+        "負けず嫌い",
+        "マイペース"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kayo.webp",
+      "assetPath": "assets/art/idol-kayo.webp"
+    },
+    {
+      "id": "hikari",
+      "number": 2,
+      "name": "轍光",
+      "short": "光",
+      "height": 155,
+      "cup": "A",
+      "team": "lapis",
+      "color": "#dfb638",
+      "tagline": "嬉しいときも、全力！",
+      "bio": "喜びも驚きも、とびきり大きなリアクションに。褒められるとすぐ調子に乗る、賑やかで素直なムードメーカー。",
+      "quote": "今の聞いたか佳代！？　あたし褒められたぞ！",
+      "tags": [
+        "オーバーリアクション",
+        "調子に乗りがち"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hikari.webp",
+      "assetPath": "assets/art/idol-hikari.webp"
+    },
+    {
+      "id": "aya",
+      "number": 3,
+      "name": "宝槻彩",
+      "short": "彩",
+      "height": 164,
+      "cup": "F",
+      "team": "lapis",
+      "color": "#a83d4e",
+      "tagline": "ほら、あんたの番だよ。",
+      "bio": "優しく気さくな、面倒見のよい先輩。周りの頑張りや魅力を見つけるのが得意で、つい人の世話を焼いてしまう。",
+      "quote": "ほら、一回水飲みな？　頑張ってるの、ちゃんと見てたからさ。",
+      "tags": [
+        "世話焼き",
+        "気さくな先輩"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-aya.webp",
+      "assetPath": "assets/art/idol-aya.webp"
+    },
+    {
+      "id": "emi",
+      "number": 4,
+      "name": "黒曜恵美",
+      "short": "恵美",
+      "height": 162,
+      "cup": "B",
+      "team": "lapis",
+      "color": "#786b88",
+      "tagline": "すべての視線を、この場所に。",
+      "bio": "クールで自信に満ちたラピスのリーダー。日々のレッスンには厳しく、ステージでは穏やかな言葉と堂々たる存在感で観客を導く。",
+      "quote": "私を見ていてください。きっと、後悔はさせませんから。",
+      "tags": [
+        "ストイック",
+        "堂々たる存在感"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-emi.webp",
+      "assetPath": "assets/art/idol-emi.webp"
+    },
+    {
+      "id": "haru",
+      "number": 5,
+      "name": "福園春",
+      "short": "ぱるる",
+      "height": 168,
+      "cup": "AA",
+      "team": "colorful-dream",
+      "color": "#b488db",
+      "tagline": "夢みたい、で終わらせない。",
+      "bio": "可愛いものと、アイドルが大好き。憧れの「るるり」を目指して、仲間と一緒に理想のアイドルへ。ふんわりした笑顔の奥に、強い負けん気も。",
+      "quote": "夢みたい、じゃ終わらせないんだからね！",
+      "tags": [
+        "可愛いもの",
+        "憧れはるるり"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-haru.webp",
+      "assetPath": "assets/art/idol-haru.webp"
+    },
+    {
+      "id": "akina",
+      "number": 6,
+      "name": "弓城秋奈",
+      "short": "あっきぃ",
+      "height": 154,
+      "cup": "B",
+      "team": "colorful-dream",
+      "color": "#e99747",
+      "tagline": "好きなら、それでよくない？",
+      "bio": "頭の回転が速く、言葉は軽快なギャル。面白そうなことや刺激のあることに目がなく、自分の「好き」を大切にする。",
+      "quote": "いや、好きだからでよくない？",
+      "tags": [
+        "頭脳派ギャル",
+        "刺激が好き"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-akina.webp",
+      "assetPath": "assets/art/idol-akina.webp"
+    },
+    {
+      "id": "moe",
+      "number": 7,
+      "name": "西藤萌",
+      "short": "もえのん",
+      "height": 164,
+      "cup": "F",
+      "team": "colorful-dream",
+      "color": "#8052ab",
+      "tagline": "ご一緒できたら、嬉しいですわ。",
+      "bio": "上品な言葉遣いの、世話好きなお嬢様。気に入った相手にはとても一途。仲間と過ごすひとときを大切にしている。",
+      "quote": "わたくしでよろしければ、お話を聞きますわ。",
+      "tags": [
+        "お嬢様",
+        "世話好き"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-moe.webp",
+      "assetPath": "assets/art/idol-moe.webp"
+    },
+    {
+      "id": "nina",
+      "number": 8,
+      "name": "街角仁奈",
+      "short": "にーな",
+      "height": 167,
+      "cup": "D",
+      "team": "colorful-dream",
+      "color": "#c12e73",
+      "tagline": "大好きな夢を、そばで。",
+      "bio": "身近な幸せやお気に入りを大切にする、優しい聞き役。「るるり」に憧れ、仲間の夢を支えることにも喜びを感じている。",
+      "quote": "あたしはこれが好き……じゃ、だめかな？",
+      "tags": [
+        "聞き上手",
+        "憧れはるるり"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-nina.webp",
+      "assetPath": "assets/art/idol-nina.webp"
+    },
+    {
+      "id": "machi",
+      "number": 9,
+      "name": "芥川麻智",
+      "short": "麻智",
+      "height": 157,
+      "cup": "C",
+      "team": "anastasia",
+      "color": "#b47fe3",
+      "tagline": "主役の席は、譲らない。",
+      "bio": "誇り高く、自信に満ちたリーダー。人の才能を見抜き、華麗なステージを目指す。自由奔放なあやめには、つい振り回されがち。",
+      "quote": "あら、その程度？　随分と自信がおありだったようだけれど。",
+      "tags": [
+        "プライドが高い",
+        "負けず嫌い"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-machi.webp",
+      "assetPath": "assets/art/idol-machi.webp"
+    },
+    {
+      "id": "ayame",
+      "number": 10,
+      "name": "美澄あやめ",
+      "short": "あやめ",
+      "height": 152,
+      "cup": "E",
+      "team": "anastasia",
+      "color": "#70a787",
+      "tagline": "面白いこと、してみない？",
+      "bio": "退屈が苦手な、いたずら好きの自由人。思いつきで周りを驚かせ、麻智の反応を楽しむことも。光とも妙に気が合う遊び仲間。",
+      "quote": "それ、成功するほうと面白いほう、どっちがいい？",
+      "tags": [
+        "いたずら好き",
+        "自由奔放"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-ayame.webp",
+      "assetPath": "assets/art/idol-ayame.webp"
+    },
+    {
+      "id": "fukurou",
+      "number": 11,
+      "name": "月田フクロウ",
+      "short": "フクロウ",
+      "height": 165,
+      "cup": "C",
+      "team": "anastasia",
+      "color": "#92b6ce",
+      "tagline": "うふふ、続きはあとで。",
+      "bio": "落ち着いた応対と、内輪で見せる賑やかさのギャップが魅力。おしゃべりが弾むと反応も大きくなり、場を華やかにしてくれる。",
+      "quote": "あらやだ、それ本当！？　ちょっと、最初から聞かせてくださる？",
+      "tags": [
+        "丁寧な物腰",
+        "おしゃべり好き"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-fukurou.webp",
+      "assetPath": "assets/art/idol-fukurou.webp"
+    },
+    {
+      "id": "mimizuku",
+      "number": 12,
+      "name": "月田ミミズク",
+      "short": "ミミズク",
+      "height": 164,
+      "cup": "C",
+      "team": "anastasia",
+      "color": "#a58ac5",
+      "tagline": "ちゃんと、見ていて。",
+      "bio": "控えめで真面目。仲間の前では、自慢や不満が顔を出すことも。頑張ったところを褒めてもらうと、ちょっと得意げに。",
+      "quote": "ね、ちゃんとできてたでしょ？",
+      "tags": [
+        "真面目",
+        "褒めてほしい"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mimizuku.webp",
+      "assetPath": "assets/art/idol-mimizuku.webp"
+    },
+    {
+      "id": "mizuchi",
+      "number": 13,
+      "name": "青瀧蛟",
+      "short": "蛟",
+      "height": 140,
+      "cup": "A",
+      "team": "waresora",
+      "color": "#477bb5",
+      "tagline": "君と、星の先へ。",
+      "bio": "自分にも仲間にも高い可能性を見いだすリーダー。柔らかな王子様のような物腰と、自分の魅力への揺るがない自信を持つ。",
+      "quote": "見惚れていたのかな？　いいよ。君に見せるための私でもあるんだから。",
+      "tags": [
+        "カリスマ",
+        "自信家"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mizuchi.webp",
+      "assetPath": "assets/art/idol-mizuchi.webp"
+    },
+    {
+      "id": "juliet",
+      "number": 14,
+      "name": "在部友里恵",
+      "short": "ジュリエット",
+      "height": 184,
+      "cup": "F",
+      "team": "waresora",
+      "color": "#b39a57",
+      "tagline": "ジュリエット、と呼んで？",
+      "bio": "海外に強く憧れ、年に数回は旅行へ。本名は友里恵だが「ジュリエット」と呼んでほしい。語り始めると止まらず、話が脱線することも。",
+      "quote": "ふふん、見ました？　今の、なかなかできることじゃありませんよ？",
+      "tags": [
+        "海外旅行",
+        "話し始めると長い"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-juliet.webp",
+      "assetPath": "assets/art/idol-juliet.webp"
+    },
+    {
+      "id": "minerva",
+      "number": 15,
+      "name": "ミネルヴァーナ・ジョンソン",
+      "short": "ミネル",
+      "height": 177,
+      "cup": "D",
+      "team": "waresora",
+      "color": "#ab4d55",
+      "tagline": "お茶に、いたしましょう。",
+      "bio": "格式高いジョンソン一族の末裔。調子に乗った蛟と友里恵をたしなめる役。午後3時のティータイムが楽しみで、甘いものがないと少しご機嫌斜め。",
+      "quote": "お茶は用意してあります。お話なら、座ってからでよろしいでしょう。",
+      "tags": [
+        "ティータイム",
+        "甘いもの"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-minerva.webp",
+      "assetPath": "assets/art/idol-minerva.webp"
+    },
+    {
+      "id": "natsume",
+      "number": 16,
+      "name": "険崎夏芽",
+      "short": "夏芽",
+      "height": 160,
+      "cup": "B",
+      "team": "jukebox",
+      "color": "#d8993d",
+      "tagline": "その感動、いっしょに！",
+      "bio": "感動や楽しさを分け合いたい盛り上げ役。気分によってテンションはさまざま。余裕があると、不思議な造語や語呂合わせが飛び出す。",
+      "quote": "ひらめきぽん！　今の、もう一回やってみよ！",
+      "tags": [
+        "造語と語呂合わせ",
+        "ラップ"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-natsume.webp",
+      "assetPath": "assets/art/idol-natsume.webp"
+    },
+    {
+      "id": "shiro",
+      "number": 17,
+      "name": "五百瀬しろ",
+      "short": "しろ",
+      "height": 162,
+      "cup": "E",
+      "team": "jukebox",
+      "color": "#e9a069",
+      "tagline": "言葉より先に、音がある。",
+      "bio": "内気で口数は少ないが、自分の感覚にはまっすぐ。絵を描くことが好きで、音や言葉でも独自の世界を表現する。",
+      "quote": "夏芽ちゃん、今のところ、もう一回。",
+      "tags": [
+        "絵を描くこと",
+        "独自の感性"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-shiro.webp",
+      "assetPath": "assets/art/idol-shiro.webp"
+    },
+    {
+      "id": "hibiki",
+      "number": 18,
+      "name": "足立響",
+      "short": "響",
+      "height": 166,
+      "cup": "D",
+      "team": "jukebox",
+      "color": "#d84c58",
+      "tagline": "心に、もっと熱を。",
+      "bio": "豪快で頼れる姉貴肌。幼い頃から親しんだクラブの熱を、音楽に乗せて届ける。美沙の前では、普段と違う甘えた一面も。",
+      "quote": "上手い下手はあと！　まず声、出してみろって！",
+      "tags": [
+        "音楽の熱",
+        "豪快な姉貴肌"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hibiki.webp",
+      "assetPath": "assets/art/idol-hibiki.webp"
+    },
+    {
+      "id": "misa",
+      "number": 19,
+      "name": "大谷美沙",
+      "short": "美沙",
+      "height": 163,
+      "cup": "D",
+      "team": "jukebox",
+      "color": "#9c6bbe",
+      "tagline": "この熱を、隣で。",
+      "bio": "「うふふ」と柔らかく笑う、落ち着いたお姉さん。DJ兼バーテンダーの父とクラブへ通い、音楽に親しんできた。響との息の合った掛け合いも魅力。",
+      "quote": "うふふ……今日は、何から始めようかしら。",
+      "tags": [
+        "音楽",
+        "ゆったりした物腰"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-misa-v2.webp",
+      "assetPath": "assets/art/idol-misa-v2.webp"
+    },
+    {
+      "id": "shio",
+      "number": 20,
+      "name": "雲居時尾",
+      "short": "時尾",
+      "height": 161,
+      "cup": "E",
+      "team": "yugen",
+      "color": "#4faaa0",
+      "tagline": "ねえ、もう少し遊ぼうよ。",
+      "bio": "ふわふわした笑顔のおてんば娘。面白そうな場所へ、気ままに寄り道。アイドルは、自分からずっと続けたいと思っている大切な楽しみ。",
+      "quote": "千詠姉、もう帰っちゃうの？　僕、まだ一緒にいたいんだけどな。",
+      "tags": [
+        "寄り道",
+        "気ままなおてんば"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-shio.webp",
+      "assetPath": "assets/art/idol-shio.webp"
+    },
+    {
+      "id": "miyabi",
+      "number": 21,
+      "name": "不破雅",
+      "short": "雅",
+      "height": 170,
+      "cup": "F",
+      "team": "yugen",
+      "color": "#526ba1",
+      "tagline": "鍛錬なら、怠らない。",
+      "bio": "薙刀で全国レベルの実力を持ち、時尾がいない時間も修行に励む。頭を使うことは大の苦手。口は悪いが、ほかのアイドルとも仲良くなりたいらしい。",
+      "quote": "時尾様、お出かけでしたら私もお供します。",
+      "tags": [
+        "薙刀",
+        "日々の鍛錬"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-miyabi.webp",
+      "assetPath": "assets/art/idol-miyabi.webp"
+    },
+    {
+      "id": "kono",
+      "number": 22,
+      "name": "橘湖乃",
+      "short": "湖乃",
+      "height": 145,
+      "cup": "AA",
+      "team": "yugen",
+      "color": "#58a4aa",
+      "tagline": "ほれ、ひと息つくとよい。",
+      "bio": "古風な言葉で話す、しっかり者の世話役。商売や人との縁を大切にし、忙しく動き回る。お酒の席では、また違う顔も見られるかも。",
+      "quote": "その前に、今日の予定を忘れてはおらんかの？",
+      "tags": [
+        "世話役",
+        "お酒"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kono.webp",
+      "assetPath": "assets/art/idol-kono.webp"
+    },
+    {
+      "id": "chie",
+      "number": 23,
+      "name": "弥生千詠",
+      "short": "千詠",
+      "height": 161,
+      "cup": "E",
+      "team": "yugen",
+      "color": "#85828b",
+      "tagline": "いつもと違う、私を。",
+      "bio": "控えめで丁寧な、手芸とお酒が好きな女の子。趣味で調べたファッションの知識も豊富。ステージでは、本人もあまり自覚のない妖艶な魅力を見せる。",
+      "quote": "すみません……でも、ここだけは、譲れません。",
+      "tags": [
+        "手芸",
+        "ファッション"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-chie.webp",
+      "assetPath": "assets/art/idol-chie.webp"
+    },
+    {
+      "id": "hakka",
+      "number": 24,
+      "name": "一条白花",
+      "short": "白花",
+      "height": 180,
+      "cup": "C",
+      "team": "gokurakuten",
+      "color": "#ca9944",
+      "tagline": "派手にいこうぜ！",
+      "bio": "男勝りで活発な、みんなを引っ張るガキ大将。面白そうなことには率先して飛び込み、町にもステージにも賑やかさを連れてくる。",
+      "quote": "やるからには派手にいこうぜ！　その方が面白いじゃねえの！",
+      "tags": [
+        "行動派",
+        "町を盛り上げたい"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hakka.webp",
+      "assetPath": "assets/art/idol-hakka.webp"
+    },
+    {
+      "id": "tenko",
+      "number": 25,
+      "name": "尊国天子",
+      "short": "天子",
+      "height": 141,
+      "cup": "A",
+      "team": "gokurakuten",
+      "color": "#b78c5a",
+      "tagline": "悪くないねぇ、こういうのも。",
+      "bio": "歴史・神話・オカルトが大好きで、実家の惣菜屋で培った料理も得意。普段は気だるげだが、好きな話題になると話が尽きない。",
+      "quote": "誰かが笑顔になってくれてんなら、別に悪くないねぇ。",
+      "tags": [
+        "オカルト",
+        "料理"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-tenko.webp",
+      "assetPath": "assets/art/idol-tenko.webp"
+    },
+    {
+      "id": "kana",
+      "number": 26,
+      "name": "佐護河奈",
+      "short": "河奈",
+      "height": 162,
+      "cup": "B",
+      "team": "gokurakuten",
+      "color": "#c64d4d",
+      "tagline": "まあ、なるようになるよね～。",
+      "bio": "いつもニコニコ、楽観的で自然体。物事を客観的に見るのが得意で、相談に乗ると的確なひと言も。自分から大きな賭けに出るのは苦手。",
+      "quote": "うーん、自分で考えた方がいいんじゃないかな～。",
+      "tags": [
+        "自然体",
+        "相談上手"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kana.webp",
+      "assetPath": "assets/art/idol-kana.webp"
+    },
+    {
+      "id": "mitsuha",
+      "number": 27,
+      "name": "法師三葉",
+      "short": "三葉",
+      "height": 165,
+      "cup": "C",
+      "team": "gokurakuten",
+      "color": "#c8a441",
+      "tagline": "この町に、もっと笑顔を。",
+      "bio": "極楽町の町長の娘。町と仲間を大切にする、優しく真面目なしっかり者。みんなを支えようと、自分にも厳しく頑張っている。",
+      "quote": "私たちなら、きっと極楽町をもっと素敵な場所にできますよ。",
+      "tags": [
+        "町が大好き",
+        "責任感が強い"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mitsuha.webp",
+      "assetPath": "assets/art/idol-mitsuha.webp"
+    },
+    {
+      "id": "mitama",
+      "number": 28,
+      "name": "十影美珠",
+      "short": "美珠",
+      "height": 150,
+      "cup": "H",
+      "team": "gokurakuten",
+      "color": "#9aa9c5",
+      "tagline": "わたしだって、できるもん！",
+      "bio": "甘えん坊で、構ってもらうと嬉しい。三葉のことを強く慕い、役に立とうと一生懸命。仲間たちとも、少しずつ距離を縮めている。",
+      "quote": "チビじゃないもん！",
+      "tags": [
+        "甘えん坊",
+        "一生懸命"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mitama.webp",
+      "assetPath": "assets/art/idol-mitama.webp"
+    },
+    {
+      "id": "shion",
+      "number": 29,
+      "name": "雲居時音",
+      "short": "時音",
+      "height": 153,
+      "cup": "AA",
+      "team": "forbidoom",
+      "color": "#849b55",
+      "tagline": "みんな、一緒がいいよね！",
+      "bio": "いつも楽しそうで、人の懐へぐいぐい飛び込む。観客の顔を覚えるのがとても得意で、また会えた喜びをまっすぐに伝えてくれる。",
+      "quote": "ねえねえ、次あっち行こ！　円も潤美も一緒！",
+      "tags": [
+        "観客を覚える",
+        "元気いっぱい"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-shion.webp",
+      "assetPath": "assets/art/idol-shion.webp"
+    },
+    {
+      "id": "madoka",
+      "number": 30,
+      "name": "不破円",
+      "short": "円",
+      "height": 168,
+      "cup": "F",
+      "team": "forbidoom",
+      "color": "#3677c4",
+      "tagline": "面白ければ、ええやろ？",
+      "bio": "人の反応を引き出すのが大好きな煽り上手。人生を楽しむことが第一で、潤美へのちょっかいも日常茶飯事。時音と一緒に自由にステージを楽しむ。",
+      "quote": "ワイ何も言うてへんやろ！　勝手に自爆しただけやんけ！",
+      "tags": [
+        "煽り上手",
+        "楽しさ第一"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-madoka.webp",
+      "assetPath": "assets/art/idol-madoka.webp"
+    },
+    {
+      "id": "urumi",
+      "number": 31,
+      "name": "橘潤美",
+      "short": "潤美",
+      "height": 155,
+      "cup": "B",
+      "team": "forbidoom",
+      "color": "#34343e",
+      "tagline": "べ、別にそういうんじゃ……！",
+      "bio": "周りの反応が気になり、ついむきになってしまう。円との賑やかな言い合いは、いつもの光景。時音には円と一緒に振り回されることも。",
+      "quote": "うれしかったわけじゃないのよ……！　勝手に決めつけないで！",
+      "tags": [
+        "むきになりがち",
+        "賑やかな掛け合い"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-urumi.webp",
+      "assetPath": "assets/art/idol-urumi.webp"
+    },
+    {
+      "id": "rai",
+      "number": 32,
+      "name": "赤兎雷",
+      "short": "雷",
+      "height": 155,
+      "cup": "B",
+      "team": "redsprite",
+      "color": "#d97382",
+      "tagline": "置いてくからな～？",
+      "bio": "無茶な思いつきで、仲間をぐいぐい引っ張るリーダー。行き先は歩きながら考える！　楽しそうに煽りながら、今日も全員を巻き込んでいく。",
+      "quote": "おい、全員出るぞ！　歩きながら決めりゃいいだろ！",
+      "tags": [
+        "大胆な行動派",
+        "勢い抜群"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-rai.webp",
+      "assetPath": "assets/art/idol-rai.webp"
+    },
+    {
+      "id": "riri",
+      "number": 33,
+      "name": "来栖梨里",
+      "short": "梨里",
+      "height": 158,
+      "cup": "D",
+      "team": "redsprite",
+      "color": "#45935a",
+      "tagline": "お付き合いしてあげますよ。",
+      "bio": "丁寧な言葉に、さらりとイヤミを乗せる頭脳派。よく気が回るが、大事なところで格好がつかないことも。雷たちとのやり取りは必見。",
+      "quote": "そこまで仰るなら、お付き合いしてあげますよ。",
+      "tags": [
+        "頭脳派",
+        "丁寧な皮肉"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-riri.webp",
+      "assetPath": "assets/art/idol-riri.webp"
+    },
+    {
+      "id": "chitose",
+      "number": 34,
+      "name": "早乙女千登勢",
+      "short": "千登勢",
+      "height": 168,
+      "cup": "G",
+      "team": "redsprite",
+      "color": "#c8a646",
+      "tagline": "負けてあげる気はないよ～。",
+      "bio": "眠たげで省エネ、普段はゆったりマイペース。それでも勝負どころは逃さない。雷たちの騒ぎにも、気だるげなひと言を返す。",
+      "quote": "ん～、面倒だね～。でも、負けてあげる気はないよ～。",
+      "tags": [
+        "マイペース",
+        "勝負強い"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-chitose.webp",
+      "assetPath": "assets/art/idol-chitose.webp"
+    },
+    {
+      "id": "kokone",
+      "number": 35,
+      "name": "皇狐々音",
+      "short": "狐々音",
+      "height": 154,
+      "cup": "D",
+      "team": "redsprite",
+      "color": "#bb4689",
+      "tagline": "大好きだから、もう一歩。",
+      "bio": "アイドルが大好きで、その魅力を誰より熱心に見つめる。少し弱気で慌てがちだが、一歩踏み出す勇気と、好きなものへの折れない気持ちを持つ。",
+      "quote": "待って待って、行く！　行くから！",
+      "tags": [
+        "アイドル好き",
+        "素直で粘り強い"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kokone.webp",
+      "assetPath": "assets/art/idol-kokone.webp"
+    },
+    {
+      "id": "hana",
+      "number": 36,
+      "name": "入間華",
+      "short": "華",
+      "height": 175,
+      "cup": "B",
+      "team": "fanfare",
+      "color": "#e07aa6",
+      "tagline": "ようこそ、私たちの舞台へ。",
+      "bio": "王子様モードではキラキラ、格好よく観客を迎えるリーダー。けれど余裕が崩れるのも早く、慌てると段取りが飛んでしまう一面が。",
+      "quote": "よく来てくれたね……。さあ、一緒に楽しもうじゃないか！",
+      "tags": [
+        "王子様モード",
+        "慌てると弱い"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hana.webp",
+      "assetPath": "assets/art/idol-hana.webp"
+    },
+    {
+      "id": "kazuna",
+      "number": 37,
+      "name": "大地一凪",
+      "short": "一凪",
+      "height": 141,
+      "cup": "J",
+      "team": "fanfare",
+      "color": "#9981dc",
+      "tagline": "あら、そうなのね～。",
+      "bio": "おっとりとした優しいお姉さん。仲間をあたたかく包み、歌を大切にしている。素直に話を信じてしまい、冗談に気づかないことも。",
+      "quote": "あら、そうなのね～。教えてくれてありがとう。",
+      "tags": [
+        "おっとり",
+        "歌が大好き"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kazuna.webp",
+      "assetPath": "assets/art/idol-kazuna.webp"
+    },
+    {
+      "id": "mio",
+      "number": 38,
+      "name": "青瀧澪",
+      "short": "澪",
+      "height": 138,
+      "cup": "AA",
+      "team": "fanfare",
+      "color": "#3987ae",
+      "tagline": "今日は、ここまでできた。",
+      "bio": "表情や言葉は少なめ。自分の考えや小さな進歩を、短い言葉でまっすぐ伝える。仲間と一緒に、一歩ずつステージを進んでいく。",
+      "quote": "まだ、できない。前よりはできる。",
+      "tags": [
+        "短い言葉",
+        "一歩ずつ"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mio.webp",
+      "assetPath": "assets/art/idol-mio.webp"
+    },
+    {
+      "id": "yuu",
+      "number": 39,
+      "name": "宝槻釉",
+      "short": "釉",
+      "height": 147,
+      "cup": "A",
+      "team": "fanfare",
+      "color": "#d74e56",
+      "tagline": "いけるいける、やってみよ！",
+      "bio": "関西弁が軽快で、人懐っこい楽観家。気楽に頼ったり励ましたりして、周りとの距離を縮める。クリスとは気心の知れた仲。",
+      "quote": "あかんかったら、そんとき考えたらええやん！",
+      "tags": [
+        "関西弁",
+        "人懐っこい"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-yuu.webp",
+      "assetPath": "assets/art/idol-yuu.webp"
+    },
+    {
+      "id": "chris",
+      "number": 40,
+      "name": "クリスティアーナ・ジョンソン",
+      "short": "クリス",
+      "height": 141,
+      "cup": "A",
+      "team": "fanfare",
+      "color": "#bbc4db",
+      "tagline": "一緒に、見てくれるかしら？",
+      "bio": "穏やかで少し控えめな、動物が大好きな女の子。困っている相手を放っておけない優しさがある。釉には、より気安く柔らかに話す。",
+      "quote": "……うん、気になっていたわ。……一緒に見てくれるかしら？",
+      "tags": [
+        "動物が好き",
+        "穏やか"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-chris.webp",
+      "assetPath": "assets/art/idol-chris.webp"
+    },
+    {
+      "id": "kagami",
+      "number": 41,
+      "name": "蒼社鑑",
+      "short": "鑑",
+      "height": 167,
+      "cup": "E",
+      "team": "justice",
+      "color": "#3874bb",
+      "tagline": "それ、見逃せないっしょ。",
+      "bio": "軽い口調で話す、ツッコミ役。焔とにとろのボケに振り回されつつも、見過ごせないことにはきちんと声を上げる。",
+      "quote": "いや、アウトっしょ、それは。見逃すわけないじゃん。",
+      "tags": [
+        "軽快なツッコミ",
+        "正義感"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-kagami.webp",
+      "assetPath": "assets/art/idol-kagami.webp"
+    },
+    {
+      "id": "homura",
+      "number": 42,
+      "name": "紅松焔",
+      "short": "焔",
+      "height": 163,
+      "cup": "F",
+      "team": "justice",
+      "color": "#df5a4f",
+      "tagline": "みんなを笑顔にするにょ！",
+      "bio": "元気いっぱい、天然ボケなリーダー。勘違いで突っ走ることもあるが、皆の笑顔を守りたい気持ちは本物。憧れのアイドルは「ももちゃん」。",
+      "quote": "難しいことはわかんないけど、あの子が泣いてるのはわかるにょ！",
+      "tags": [
+        "天然ボケ",
+        "笑顔を守りたい"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-homura.webp",
+      "assetPath": "assets/art/idol-homura.webp"
+    },
+    {
+      "id": "nitro",
+      "number": 43,
+      "name": "橙木にとろ",
+      "short": "にとろ",
+      "height": 164,
+      "cup": "D",
+      "team": "justice",
+      "color": "#e5b63e",
+      "tagline": "次は、少し調整しましょう。",
+      "bio": "落ち着いた柔らかな話し方。ものづくりに長けた技術者で、淡々としたひと言が思わぬボケになることも。チームの仲間を静かに見守る。",
+      "quote": "二人とも、続きは座ってからにしない？",
+      "tags": [
+        "ものづくり",
+        "淡々としたボケ"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-nitro.webp",
+      "assetPath": "assets/art/idol-nitro.webp"
+    },
+    {
+      "id": "mimino",
+      "number": 44,
+      "name": "雲居巳実",
+      "short": "ミミノ",
+      "height": 149,
+      "cup": "B",
+      "team": "prism",
+      "color": "#b9bdc6",
+      "tagline": "少しずつ、私らしく。",
+      "bio": "気弱で自分を低く見がち。けれど、悪気のないひと言が周りを煽ってしまうことも。いじられても妙にへこたれない、不思議な強さがある。",
+      "quote": "私なんかのファンをしてるなんて、あなたもよっぽど物好きですね……。",
+      "tags": [
+        "控えめ",
+        "無自覚なひと言"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-mimino.webp",
+      "assetPath": "assets/art/idol-mimino.webp"
+    },
+    {
+      "id": "hotaru",
+      "number": 45,
+      "name": "火垂瑠流",
+      "short": "ホタル",
+      "height": 160,
+      "cup": "F",
+      "team": "prism",
+      "color": "#e0bf39",
+      "tagline": "ええ、それで？",
+      "bio": "丁寧な物腰と、崩れない笑顔。物事を冷静に考え、筋道や証拠を大切にする現実主義者。柔らかな表情のまま、鋭い言葉を放つ。",
+      "quote": "ええ、それで？　証拠ですよ、証拠。",
+      "tags": [
+        "笑顔で論理的",
+        "現実主義"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hotaru.webp",
+      "assetPath": "assets/art/idol-hotaru.webp"
+    },
+    {
+      "id": "hataori",
+      "number": 46,
+      "name": "畑見織香",
+      "short": "ハタオリ",
+      "height": 158,
+      "cup": "E",
+      "team": "prism",
+      "color": "#e98e38",
+      "tagline": "ギャハハ、最高じゃん！",
+      "bio": "よく笑い、豪快で挑発的なギャル。仲間を大切にし、身内のためなら頼もしく前へ出る。ライブでも、勢いのある魅力を放つ。",
+      "quote": "ギャハハ！　今日のライブも最高に暴れられそうじゃん！",
+      "tags": [
+        "豪快な笑い",
+        "仲間思い"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-hataori.webp",
+      "assetPath": "assets/art/idol-hataori.webp"
+    },
+    {
+      "id": "nanaho",
+      "number": 47,
+      "name": "霊堂七帆",
+      "short": "ナナホ",
+      "height": 172,
+      "cup": "B",
+      "team": "prism",
+      "color": "#bd4358",
+      "tagline": "君の視線を、独り占め。",
+      "bio": "甘く柔らかな言葉で距離を縮める、王子様のような美少女。一人称は「俺」。名前にちゃんを付ける、親しげな呼び方も特徴。",
+      "quote": "今日も君の視線、俺が全部独り占めしていいよね？",
+      "tags": [
+        "甘い言葉",
+        "王子様のような物腰"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-nanaho.webp",
+      "assetPath": "assets/art/idol-nanaho.webp"
+    },
+    {
+      "id": "maimai",
+      "number": 48,
+      "name": "嵐山真唯",
+      "short": "マイマイ",
+      "height": 155,
+      "cup": "A",
+      "team": "prism",
+      "color": "#a5b83f",
+      "tagline": "まずは、体を動かすぞ！",
+      "bio": "明るく素直で、体力抜群。考えるよりも、走ったり体を動かしたりすることが得意。賑やかなチームを、元気と親しみやすさでつないでくれる。",
+      "quote": "終わったら、みんなでご飯食べに行こうぜ！",
+      "tags": [
+        "走ること",
+        "体力抜群"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-maimai.webp",
+      "assetPath": "assets/art/idol-maimai.webp"
+    },
+    {
+      "id": "queen",
+      "number": 49,
+      "name": "針生王女",
+      "short": "クイーン",
+      "height": 168,
+      "cup": "E",
+      "team": "prism",
+      "color": "#448c5a",
+      "tagline": "極上の夢を、見せてあげる。",
+      "bio": "優雅でプライドが高い、厳しいお姉様。自分の美意識を大切にし、チームでは副リーダーを務める。アゲハを支える姿も印象的。",
+      "quote": "私のステージへようこそ。極上の夢を見せてあげるわ。",
+      "tags": [
+        "美意識が高い",
+        "副リーダー"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-queen.webp",
+      "assetPath": "assets/art/idol-queen.webp"
+    },
+    {
+      "id": "dragon",
+      "number": 50,
+      "name": "飛野龍子",
+      "short": "ドラゴン",
+      "height": 159,
+      "cup": "D",
+      "team": "prism",
+      "color": "#55b4c1",
+      "tagline": "遅れずに、ついてきやがれ！",
+      "bio": "強い言葉と、勢いのある振る舞いが特徴。嘘や媚びを嫌う、まっすぐな性格。アゲハを「姉貴」と呼んで慕っている。",
+      "quote": "てめーらの声援、ちゃんと届いてるぜ。",
+      "tags": [
+        "まっすぐ",
+        "迫力のある言葉"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-dragon.webp",
+      "assetPath": "assets/art/idol-dragon.webp"
+    },
+    {
+      "id": "ichiru",
+      "number": 51,
+      "name": "糸金一縷",
+      "short": "イチル",
+      "height": 162,
+      "cup": "C",
+      "team": "prism",
+      "color": "#496eae",
+      "tagline": "こ、こちらは私が……！",
+      "bio": "緊張しがちだが、真面目で責任感が強い。事務や調整でチームを支える頑張り屋。強く言おうとして、少し背伸びした口調になることも。",
+      "quote": "だ、大丈夫です。こちらの確認は私が……！",
+      "tags": [
+        "真面目",
+        "調整役"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-ichiru.webp",
+      "assetPath": "assets/art/idol-ichiru.webp"
+    },
+    {
+      "id": "iehime",
+      "number": 52,
+      "name": "亜里園葦江",
+      "short": "イエヒメ",
+      "height": 140,
+      "cup": "AA",
+      "team": "prism",
+      "color": "#a166c1",
+      "tagline": "一番に、決まってるでしょ！",
+      "bio": "小柄でも態度は堂々。口では強気なことを言いながら、裏では練習を重ねる努力家。憧れのアイドルは、姉の「るるり」。",
+      "quote": "誰よりも練習してるんだから、一番に決まってるでしょ！",
+      "tags": [
+        "負けず嫌い",
+        "努力家"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-iehime.webp",
+      "assetPath": "assets/art/idol-iehime.webp"
+    },
+    {
+      "id": "sickle",
+      "number": 53,
+      "name": "シックル",
+      "short": "シックル",
+      "height": 161,
+      "cup": "B",
+      "team": "prism",
+      "color": "#45444f",
+      "tagline": "……だから、歌う。",
+      "bio": "おしゃべりは少し苦手で、素朴な言葉をぽつりぽつり。歌うときは生き生きとした顔を見せる。アゲハや仲間のそばで、ゆっくり過ごしている。",
+      "quote": "……おはなしするのは、にがて。だから、歌う。",
+      "tags": [
+        "口数は少なめ",
+        "歌うと生き生き"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-sickle.webp",
+      "assetPath": "assets/art/idol-sickle.webp"
+    },
+    {
+      "id": "ageha",
+      "number": 54,
+      "name": "寐羅莉乃愛夏羽",
+      "short": "アゲハ",
+      "height": 161,
+      "cup": "D",
+      "team": "prism",
+      "color": "#dc8eaf",
+      "tagline": "君と一緒に、夢の先へ。",
+      "bio": "柔らかな笑顔で仲間を迎える、PRISMのリーダー。周りを受け止める優しさと、夢を諦めない意志を持つ。11人それぞれの魅力を結びつける存在。",
+      "quote": "私の夢を一緒に信じてくれる、あなたがいるからだよ。",
+      "tags": [
+        "優しい笑顔",
+        "夢を諦めない"
+      ],
+      "image": "https://raw.githubusercontent.com/ginghum/IDOL/a6025e0b5c8d026ba87b36a93d6a5fac7e492d34/assets/art/idol-ageha.webp",
+      "assetPath": "assets/art/idol-ageha.webp"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ginghum.github.io/JODOL/sitemap.xml
