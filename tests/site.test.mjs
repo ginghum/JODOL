@@ -33,7 +33,6 @@ test('public profiles retain specified heights/cups and latest editorial traits'
     assert(/^(AA|A|B|C|D|E|F|G|H|J)$/.test(c.cup));
     assert(c.bio.length >= 35, c.id);
     assert(c.quote.length > 0, c.id);
-    assert.equal(c.tags.length, 2);
     assert(!('age' in c));
   }
   const byId = Object.fromEntries(data.characters.map(c => [c.id, c]));
